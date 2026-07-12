@@ -13,7 +13,7 @@
  v
 [Hypervisor]
  |
-(Bridge / Internal IP 192.168.210.101)
+(Bridge / Internal IP 192.168.210.101, Gatweway 192.168.210.100)
  v
 [VM]
   </pre>
