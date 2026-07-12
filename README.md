@@ -1,6 +1,6 @@
 <div align="center">
   <h1>IP Transit</h1>
-  <p> WireGuard - Encapsulate traffic over the Internet using a WireGuard Tunnel</p>
+  <p> WireGuard - Securely encapsulate and route public IPv4s across the internet.</p>
   <p> 1:1 NAT:</p>
   <pre>
 [Public Internet]
